@@ -1,0 +1,12 @@
+{
+  "name": "mafraznat-store",
+  "version": "1.0.0",
+  "description": "متجر مفرزنات بيتية برابطين: واجهة الزبائن ولوحة تحكم المالك",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

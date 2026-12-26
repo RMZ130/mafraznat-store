@@ -1,0 +1,7 @@
+data/auth.json
+data/orders.json
+data/*.tmp
+uploads/*
+!uploads/.gitkeep
+node_modules/
+.DS_Store

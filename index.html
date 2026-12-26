@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطبخ أم فيصل للمفرزنات | اطلب الآن</title>
+  <meta name="description" content="مفرزنات بيتية طازجة محضرة يومياً بعناية ونظافة جاهزة للقلي أو الفرن أو القلاية الهوائية." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b84a27'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='32' font-weight='700'%3E%D9%85%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="announcement-bar" class="announcement-bar" hidden></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="الرئيسية">
+        <div id="brand-mark" class="brand-mark">م</div>
+        <div class="brand-meta">
+          <div id="brand-name" class="brand-name">جاري التحميل...</div>
+          <div id="brand-status" class="brand-status">
+            <span class="status-dot"></span>
+            <span id="brand-status-text">متاح للطلبات</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <a id="header-wa-link" class="btn btn-secondary btn-sm btn-wa-top" target="_blank" rel="noopener noreferrer" hidden>
+          واتساب
+        </a>
+        <button id="open-cart-btn" class="cart-btn" type="button" aria-label="فتح السلة">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>السلة</span>
+          <span id="header-cart-count" class="cart-count tabular">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <h1 id="hero-title" class="hero-title">مطبخ أم فيصل للمفرزنات</h1>
+            <p id="hero-subtitle" class="hero-subtitle">مفرزنات بيتية محضرة يومياً بعناية ونظافة جاهزة للقلي أو الفرن أو القلاية الهوائية.</p>
+
+            <div id="hero-meta-row" class="hero-meta-row"></div>
+
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary btn-lg">تصفح الأصناف</a>
+              <a id="hero-wa-link" class="btn btn-secondary btn-lg" target="_blank" rel="noopener noreferrer" hidden>استفسار عبر الواتساب</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img id="hero-image" src="images/hero_spread.jpg" alt="تشكيلة مفرزنات بيتية" />
+          </div>
+        </div>
+
+        <div class="trust-strip" aria-label="مميزات المتجر">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <strong>تحضير بيتي ونظيف</strong>
+              <span>مكونات طازجة وتغليف محكم للتفريز</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>جاهزة خلال دقائق</strong>
+              <span>للقلي العميق أو الفرن أو القلاية الهوائية</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <strong>طلب سهل وتأكيد فوري</strong>
+              <span id="trust-delivery-note">توصيل سريع أو استلام مباشر</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="catalog-section">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div id="category-tabs" class="category-tabs" role="tablist" aria-label="أقسام المفرزنات"></div>
+          <div class="search-wrap">
+            <label for="search-input" class="sr-only">ابحث عن صنف</label>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input id="search-input" class="search-input" type="search" placeholder="ابحث عن سمبوسة، كبة، ورق عنب..." />
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <h2 id="catalog-heading">جميع الأصناف</h2>
+          <span id="catalog-count" class="tabular"></span>
+        </div>
+
+        <div id="products-grid" class="products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div id="footer-brand" class="footer-brand"></div>
+        <div id="footer-hours"></div>
+        <div id="footer-pickup"></div>
+      </div>
+      <div>
+        <a id="footer-wa-link" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer" hidden>
+          تواصل معنا عبر الواتساب
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- شريط السلة العائم للجوال -->
+  <button id="floating-cart-bar" class="floating-cart-bar" type="button" aria-label="عرض السلة وإتمام الطلب">
+    <div class="floating-cart-info">
+      <span id="floating-cart-count" class="cart-count tabular">0</span>
+      <span>إتمام الطلب</span>
+    </div>
+    <span id="floating-cart-total" class="floating-cart-total tabular">0 ر.س</span>
+  </button>
+
+  <!-- درج السلة وإتمام الطلب -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 id="drawer-title">سلة الطلب</h2>
+      <button id="close-cart-btn" class="icon-btn" type="button" aria-label="إغلاق السلة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+    <div id="drawer-footer" class="drawer-footer"></div>
+  </aside>
+
+  <script src="store-data.js"></script>
+  <script src="shared.js"></script>
+  <script src="store.js"></script>
+</body>
+</html>
