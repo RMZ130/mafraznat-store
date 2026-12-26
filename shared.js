@@ -112,8 +112,10 @@
     try {
       const res = await fetch("/api/health", { cache: "no-store" });
       if (!res.ok) return false;
+      const ct = (res.headers.get("content-type") || "").toLowerCase();
+      if (!ct.includes("application/json")) return false;
       const data = await res.json();
-      return Boolean(data && data.ok);
+      return Boolean(data && data.ok === true && data.mode === "server");
     } catch {
       return false;
     }

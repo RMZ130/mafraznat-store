@@ -11,6 +11,11 @@
   padding: 20px;
 }
 
+.pin-screen[hidden],
+#admin-app[hidden] {
+  display: none !important;
+}
+
 .pin-card {
   width: min(410px, 100%);
   background: var(--surface);

@@ -975,6 +975,11 @@
       const pin = document.getElementById("pin-input").value;
       const errEl = document.getElementById("pin-error");
       errEl.hidden = true;
+      if (state.mode !== "server") {
+        document.getElementById("pin-input").value = "";
+        await showAdminApp();
+        return;
+      }
       try {
         const res = await fetch("/api/admin/login", {
           method: "POST",
@@ -982,6 +987,13 @@
           credentials: "same-origin",
           body: JSON.stringify({ pin }),
         });
+        if (res.status === 405) {
+          state.mode = "static";
+          document.getElementById("pin-input").value = "";
+          await showAdminApp();
+          U.showToast("تم فتح لوحة التحكم بالوضع الثابت (بدون خادم)", "success");
+          return;
+        }
         const rawText = await res.text();
         let data = {};
         try { data = JSON.parse(rawText); } catch {}
